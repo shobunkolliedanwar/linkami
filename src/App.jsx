@@ -305,11 +305,11 @@ function App() {
             </button>
           </form>
 
-          <div style={{ marginTop: '1.5rem', padding: '1rem', background: '#f0f4f8', borderRadius: '8px', fontSize: '12px', color: '#475569' }}>
+          {/* <div style={{ marginTop: '1.5rem', padding: '1rem', background: '#f0f4f8', borderRadius: '8px', fontSize: '12px', color: '#475569' }}>
             <p style={{ margin: '0 0 0.5rem 0', fontWeight: '600' }}>Kredensial Demo:</p>
             <p style={{ margin: '0.25rem 0', fontFamily: 'monospace' }}>Username: <strong>admin</strong></p>
             <p style={{ margin: '0.25rem 0', fontFamily: 'monospace' }}>Password: <strong>admin123</strong></p>
-          </div>
+          </div> */}
         </div>
       </div>
     );
@@ -1131,11 +1131,11 @@ function App() {
         </button>
       </div>
 
-      {showAdminHint && (
+      {/* {showAdminHint && (
         <div style={{ background: 'rgba(139, 92, 246, 0.1)', border: '1px solid rgba(139, 92, 246, 0.3)', padding: '1rem 2rem', color: 'rgba(255, 255, 255, 0.7)', fontSize: '12px' }}>
           💡 <strong>Tip:</strong> Klik dua kali tombol pengaturan untuk masuk Admin
         </div>
-      )}
+      )} */}
 
       {/* Hero Section */}
       <div style={{ padding: '4rem 2rem', textAlign: 'center', maxWidth: '800px', margin: '0 auto' }}>
